@@ -18,7 +18,11 @@ Feng has the [Clown](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Clown) a
 
 ## Moveset
 ### Starting moveset
-* Rip Essay (English)
+* Steal Code (Tech)
 * Throw Chair (Neutral)
+* Stack Overflow (Tech)
 * Snort Candy (Neutral)
+
+### Learnable moves
+* Rip Essay (English)
 * Swear (English)
