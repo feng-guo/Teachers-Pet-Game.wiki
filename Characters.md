@@ -1,14 +1,14 @@
 Current list of characters that we are planning to implement
 
 ## Playable
-* Joyce
-* Yash
-* Sihan
-* [Feng](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Feng)
-* Johann
-* Angela
-* Misha
-* Bill
+* Joyce Truong
+* Yash Arora
+* Sihan Su
+* [Feng](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Feng) Guo
+* Johann Muth
+* Angela Mao 
+* Misha Larionov
+* Bill Liu
 
 ## Passive Friendly
 * Mr. Kutluoglu
@@ -24,5 +24,37 @@ Current list of characters that we are planning to implement
 * Mr. Wengle
 * Mrs. Kostanenko
 
+### Tech Department
+* Mr. Mangat
+* Mrs. Stretten
+* Mrs. Martin
+
+### English Department
+* Mr. Pomakov
+* Mr. Cimmetta
+* Mr. Kenny
+
+### Neutral
+* Mr. Harris
+* Mr. Baulk
+* Mrs. Mackay
+
 ### Random NPCs
-* Joyce (Huang)
+* Joyce Huang
+* Alston Lo
+* Katelyn Wang
+* Michael Oren
+* Royi Luo
+* Samyar Vahid
+* Armanya Dalmia
+* Daniel Yun
+* Jinwoo Suk
+* David Bao
+* Rosemary Fang
+* Nikhil James
+* Echo Chen
+* Veronica Cui
+* Eleanor Feng
+* Shihan Qin
+* Dani Fox
+* Tara Rafi
