@@ -1,1 +1,24 @@
-Sihan is the best character in the entire game.
+Sihan is a playable character of Teacher's Pet. She is one of the four starting protagonists.
+
+## History
+Sihan is an emotionally unstable character with a constant resting bitch face. However, she has a very sweet personality and holds onto her friends tightly. She tends to idolize those around her.
+
+## Base statistics
+* Health: 20
+* Attack: 20
+* Intelligence: 65
+* Defence: 60
+* Speed: 35
+
+## Typing 
+Sihan is of the [English](https://github.com/feng-guo/Teachers-Pet-Game/wiki/English] Type.
+
+## Ability
+Sihan has the [Distressed](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Distressed) ability.
+
+## Moveset
+### Starting moveset
+* Argue (English)
+* Cram (Neutral)
+* Cry (Neutral)
+* Attract (Neutral)
