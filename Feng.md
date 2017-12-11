@@ -1,0 +1,19 @@
+Feng is a playable character of Teacher's Pet. He is one of the four starting protagonists.
+
+## History
+Feng is known to be a violent individual with a short temper and explosive personality. He is 6 feet tall and has a beefy physique composed of both fat and muscle. His academics are mediocre at best. Feng has shown interest in the [Technology](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Technology) subject.
+
+## Base statistics
+
+## Typing
+Feng is of the Technology type.
+
+## Ability
+Feng has the [Clown](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Clown) ability.
+
+## Moveset
+### Starting moveset
+* Rip Essay (English)
+* Throw Chair (Neutral)
+* Snort Candy (Neutral)
+* Swear (English)
