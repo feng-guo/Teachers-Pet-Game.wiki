@@ -4,7 +4,7 @@ Current list of characters that we are planning to implement
 * Joyce
 * Yash
 * Sihan
-* Feng
+* [Feng](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Feng)
 * Johann
 * Angela
 * Misha
