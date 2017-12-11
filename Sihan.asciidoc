@@ -11,10 +11,10 @@ Sihan is an emotionally unstable character with a constant resting bitch face. H
 * Speed: 35
 
 ## Typing 
-Sihan is of the [English](https://github.com/feng-guo/Teachers-Pet-Game/wiki/English] Type.
+Sihan is of the [English] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/English] Type.
 
 ## Ability
-Sihan has the [Distressed](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Distressed) ability.
+Sihan has the [Distressed] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Distressed) ability.
 
 ## Moveset
 ### Starting moveset
