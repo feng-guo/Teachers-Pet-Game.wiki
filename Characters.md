@@ -4,7 +4,7 @@ Current list of characters that we are planning to implement
 * Joyce Truong
 * Yash Arora
 * Sihan Su
-* [Feng](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Feng) Guo
+* [Feng Guo](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Feng)
 * Johann Muth
 * Angela Mao 
 * Misha Larionov
