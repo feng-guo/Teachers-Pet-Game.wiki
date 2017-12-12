@@ -11,7 +11,7 @@ When you try to make a program, it's common sense to seek out help if you don't 
 
 **Power**
 
-* Deoptimize code has a base power of 50. Max 10 PP.
+Deoptimize code has a base power of 50. Max 10 PP.
 
 ### Stack Overflow
 Stack Overflow is the website, along with Google, that has been able to keep programmers employed for decades. Stack Overflow originates from the the term "Stack buffer overflow", which occurs when a program writes to memory on a call stack outside the intended data structure. This error usually occurs when a recursive program does not terminate.
