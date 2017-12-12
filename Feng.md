@@ -26,3 +26,5 @@ Feng has the [Clown](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Clown) a
 ### Learnable moves
 * Rip Essay (English)
 * Swear (English)
+* Deoptimize Code (English)
+* Make memes
