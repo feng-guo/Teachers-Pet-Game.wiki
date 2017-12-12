@@ -1,9 +1,9 @@
 Current list of characters that we are planning to implement
 
 ## Playable
-* Joyce Truong
-* Yash Arora
-* Sihan Su
+* [Joyce Truong](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Joyce)
+* [Yash Arora](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Yash)
+* [Sihan Su](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Sihan)
 * [Feng Guo](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Feng)
 * Johann Muth
 * Angela Mao 
