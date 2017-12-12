@@ -10,7 +10,8 @@ When you try to make a program, it's common sense to seek out help if you don't 
 * Running inefficient stolen code is okay if your professor does not care about how fast your program is.
 
 **Power**
-*Deoptimize code has a base power of 50. Max 10 PP.
+
+* Deoptimize code has a base power of 50. Max 10 PP.
 
 ### Stack Overflow
 Stack Overflow is the website, along with Google, that has been able to keep programmers employed for decades. Stack Overflow originates from the the term "Stack buffer overflow", which occurs when a program writes to memory on a call stack outside the intended data structure. This error usually occurs when a recursive program does not terminate.
@@ -19,6 +20,7 @@ Stack Overflow is the website, along with Google, that has been able to keep pro
 * Stack Overflow is the only website you need to land yourself a programming job. Frustrates teachers.
 
 **Power**
+
 Stack Overflow has a base power of 30. Max 20 PP.
 
 ### Steal Code
@@ -28,4 +30,5 @@ When you need help with an algorithm, it would make the most sense to ask for he
 * Programming is hard. Stealing? Not so much.
 
 **Power**
+
 Steal code has a base power of 40. Max 15 PP.
