@@ -1,4 +1,4 @@
-Technology is a type of subject that people can be. People with the technology type show a general interest with technology through innovation and design. Technological people can program in different languages and can use any sort of software available.
+Technology is a type of subject that people can be. People with the technology type show a general interest with technology through innovation and design. Technological people can program in different languages and can use any sort of software available. Technology is effective against science and is weak to English.
 
 # Moves
 
