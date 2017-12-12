@@ -21,4 +21,4 @@ Sihan has the https://github.com/feng-guo/Teachers-Pet-Game/wiki/Distressed[Dist
 * Argue (English)
 * Cram (Neutral)
 * Cry (Neutral)
-* Attract (Neutral)
+* Ghost (Neutral)
