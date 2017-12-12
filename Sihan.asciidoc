@@ -1,7 +1,7 @@
 Sihan is a playable character of Teacher's Pet. She is one of the four starting protagonists.
 
 ## History
-Sihan is an emotionally unstable character who always looks angry. People often initially perceive her as hating human interaction. However, she has a very sweet personality on the inside and holds onto her friends tightly. She tends to idolize those around her which usually backfires. Sihan works really hard on her grades but they keep going down, which is why she can often be seen either not sleeping or crying. She has shown interest in the English subject.
+Sihan is an emotionally unstable character who always looks angry. However, she has a very sweet personality on the inside and holds onto her friends tightly. She tends to idolize those around her. Sihan works really hard on her grades but they keep going down, which is why she can often be seen either not sleeping or crying. She has shown interest in the (https://github.com/feng-guo/Teachers-Pet-Game/wiki/English)[English] subject.
 
 ## Base statistics
 * Health: 20
@@ -19,6 +19,6 @@ Sihan has the https://github.com/feng-guo/Teachers-Pet-Game/wiki/Distressed[Dist
 ## Moveset
 ### Starting moveset
 * Argue (English)
-* Cram (Neutral)
+* Binge essays (English)
 * Cry (Neutral)
 * Dbomb (Neutral)
