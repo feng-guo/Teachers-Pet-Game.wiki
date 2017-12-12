@@ -18,7 +18,7 @@ Feng has the [Clown](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Clown) a
 
 ## Moveset
 ### Starting moveset
-* Steal Code (Tech)
+* [Steal Code](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Technology#StealCode) (Tech)
 * Throw Chair (Neutral)
 * Stack Overflow (Tech)
 * Snort Candy (Neutral)
