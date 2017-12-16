@@ -19,12 +19,12 @@ Feng has the [Clown](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Clown) a
 ## Moveset
 ### Starting moveset
 * [Steal Code](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Technology#steal-code)
-* Throw Chair (Neutral)
+* [Throw Chair] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#throw-code)
 * [Stack Overflow](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Technology#stack-overflow)
-* Snort Candy (Neutral)
+* [Snort Candy] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#snort-candy)
 
 ### Learnable moves
-* Rip Essay (English)
-* Swear (English)
-* [Deoptimize Code](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Technology#deoptimize-code) 
-* Make memes
+* [Rip Essay] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#rip-essay)
+* [Swear] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#swear)
+* [Deoptimize Code] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Technology#deoptimize-code) 
+* [Make memes] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#make-memes)
