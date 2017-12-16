@@ -19,12 +19,12 @@ Feng has the [Clown](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Clown) a
 ## Moveset
 ### Starting moveset
 * [Steal Code](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Technology#steal-code)
-* [Throw Chair] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#throw-code)
+* [Throw Chair](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#throw-code)
 * [Stack Overflow](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Technology#stack-overflow)
-* [Snort Candy] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#snort-candy)
+* [Snort Candy](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#snort-candy)
 
 ### Learnable moves
-* [Rip Essay] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#rip-essay)
-* [Swear] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#swear)
-* [Deoptimize Code] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Technology#deoptimize-code) 
-* [Make memes] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#make-memes)
+* [Rip Essay](https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#rip-essay)
+* [Swear](https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#swear)
+* [Deoptimize Code](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Technology#deoptimize-code) 
+* [Make memes](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#make-memes)
