@@ -11,17 +11,18 @@ Joyce is a mentally constipated and sleep deprived individual who values her aca
 * Speed: 60
 
 ## Typing
-Joyce is of the Math type.
+Joyce is of the [Math](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math) type.
 
-## Typing
-Joyce has the Persistent ability. (defence goes up)
+## Ability
+Joyce has the [Persistent](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Abilities#persistent) ability. 
 
 ## Moveset
 ### Starting moveset
-* Cram (Neutral)
-* Throw Basketball (Neutral)
-* Quick Maths (Math)
-* Call Uber (Neutral)
+* [Cram] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#cram)
+* [Throw Basketball] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#throw-basketball)
+* [Quick Maths] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#quick-maths)
+* [Call Uber] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#call-uber)
 
 ### Learnable moveset
-* 
+* [Calculate Average] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#calculate-average)
+* [Spam Calculator] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#spam-calculator)
