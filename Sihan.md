@@ -21,7 +21,7 @@ Sihan has the [Distressed](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Di
 * [Argue](https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#argue) 
 * [Cram](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#cram)
 * [Cry](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#cry)
-* [Ghost] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#ghost)
+* [Ghost](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#ghost)
 
 ### Learnable moves
 * [Debate](https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#debate)
