@@ -11,13 +11,13 @@ Current list of characters that we are planning to implement
 * Bill Liu
 
 ## Passive Friendly
-* Mr. Kutluoglu
+* [Mr. Kutluoglu](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Kutluoglu)
 
 ## Opponents
 ### Math Department
-* Mr. Shim
-* Mr. Choi
-* Mr. Timmerman 
+* [Mr. Shim](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Shim)
+* [Mr. Choi](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Choi)
+* [Mr. Timmerman](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Timmerman) 
 
 ### Science Department
 * Mr. Gissing
