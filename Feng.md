@@ -14,7 +14,7 @@ Feng is known to be a violent individual with a short temper and explosive perso
 Feng is of the Technology type.
 
 ## Ability
-Feng has the [Clown](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Clown) ability.
+Feng has the [Clown](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Abilities#clown) ability.
 
 ## Moveset
 ### Starting moveset
