@@ -14,14 +14,16 @@ Yash is a tryhard individual on the outside, but has really given up. He compens
 Yash is of the [Science](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Science) type.
 
 ## Ability
-Yash has the [Unburden](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Unburden) ability.
+Yash has the [Relieve](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Abilities#relieve) ability.
 
 ## Moveset
 ### Starting moveset
-* Quadratic Formula (Math)
-* Chemistry Pun (Science)
-* Dodge Homework (Neutral)
-* TLAP (Science)
+* [Quadratic Formula](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#quadratic-formula)
+* [Chemistry Pun](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Science#chemistry-pun)
+* [Dodge Homework](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#dodge-homework)
+* [TLAP](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Science#tlap)
 
 ### Learnable moves
-* Complain (Neutral)
+* [Complain](https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#complain)
+* [Squeeze Cheeks](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#squeeze-cheeks)
+* [Implement APIs](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Technology#implement-apis)
