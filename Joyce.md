@@ -18,11 +18,11 @@ Joyce has the [Persistent](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Ab
 
 ## Moveset
 ### Starting moveset
-* [Cram] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#cram)
-* [Throw Basketball] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#throw-basketball)
-* [Quick Maths] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#quick-maths)
-* [Call Uber] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#call-uber)
+* [Cram](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#cram)
+* [Throw Basketball](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#throw-basketball)
+* [Quick Maths](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#quick-maths)
+* [Call Uber](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#call-uber)
 
 ### Learnable moveset
-* [Calculate Average] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#calculate-average)
-* [Spam Calculator] (https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#spam-calculator)
+* [Calculate Average](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#calculate-average)
+* [Spam Calculator](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#spam-calculator)
