@@ -15,9 +15,9 @@ Current list of characters that we are planning to implement
 
 ## Opponents
 ### Math Department
-* [Mr. Shim](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Shim)
-* [Mr. Choi](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Choi)
-* [Mr. Timmerman](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Timmerman) 
+* [Mr. Shim](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Mr.-Shim)
+* [Mr. Choi](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Mr.-Choi)
+* [Mr. Timmerman](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Mr.-Timmerman) 
 
 ### Science Department
 * Mr. Gissing
