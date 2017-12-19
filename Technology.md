@@ -1,6 +1,15 @@
 Technology is a type of subject that people can be. People with the technology type show a general interest with technology through innovation and design. Technological people can program in different languages and can use any sort of software available. Technology is effective against science and is weak to English.
 
 # Moves
+## Effect
+### Implement APIs
+Implementing APIs are generally easy except when they make no sense, the documentation is for a language that you are not using and you are trying to cram it in before submissions are due on Devpost
+
+**Description**: I hope I don't run out of API calls during the demo.
+
+**Effect**
+* Doubles the speed of the user
+* PP: 8
 
 ## Intelligence
 ### Deoptimize Code
