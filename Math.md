@@ -37,7 +37,7 @@ Whenever you attempt an assessment for math, you either pray to the god Bimesh D
 **Description**: Math Angels will rain pain upon you!
 
 **Effect**
-* Doubles the intelligence of the user by 2
+* Doubles the intelligence of the user
 * PP: 5
 
 ## Intelligence 
