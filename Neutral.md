@@ -2,6 +2,15 @@ Neutral moves do not belong in either science, math, English, or Technology. If 
 
 # Moves
 ## Attack
+### Throw Basketball
+As a sport, basketball is very popular sport among young individuals. It is a high-intensity sport because players are expected to run, dribble a ball, and shoot when necessary. Basketballs are also relatively hard, except not really.
+
+**Description**: Don't break your ankles.
+
+**Effect**
+* Base power: 30
+* PP: 20
+
 ### Throw Chair
 Whenever frustrated, a student my resort to flinging furniture around to relieve them of tension. Usually this involves a desk or a chair. When thrown, chairs can be extremely lethal, causing heavy bruising, concussions, or open wounds. Many school boards have a policy against throwing, especially chairs.
 
@@ -14,6 +23,34 @@ Put that chair down!
 * PP: 10
 
 ## Effect
+### Call Uber
+Instead of walking the 2 meters, some people prefer calling an Uber to arrive at their destination. Said people are usually stacked or just very, very lazy.
+
+**Description**: Why are you Ubering there, it's literally 2 steps away.
+
+**Effect*
+* Doubles the speed of the user
+* PP: 10
+
+### Cram
+Cramming right before an assessment is a surefire way to get someone to want death. You do gain short-term memory of a certain subject, however.
+
+**Description**: There is no way that I am going to remember all 15 chapters before the exam.
+
+**Effect**
+* Doubles the intelligence of the user
+* PP: 5
+
+### Cry
+Crying is a good part of school because it relieves the mental stresses associated with learning. Even though you end up feeling like crap for crying your heart out, biologically, it should relieve something. Whether that happens or not depends on what you cry over.
+
+**Description**: This is the fourth time I've cried at school this week and it's only Tuesday.
+
+**Effect**
+* Refills the health of the user
+* Puts the user to sleep
+* PP: 5
+
 ### Make Memes
 Memes are a universal method of communication. People of different cultures can all learn to accept this form of communication, mainly via the Internet. While a lot of memes are garbage, the more relatable ones are considered to be funny and are therefore more accepted. There is a sense of pride when making memes, which increases the mental health of the user.
 
