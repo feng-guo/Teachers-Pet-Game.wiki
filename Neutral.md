@@ -9,7 +9,9 @@ As a sport, basketball is very popular sport among young individuals. It is a hi
 
 **Effect**
 * Base power: 30
+* Accuracy: 95%
 * PP: 20
+* Priority +2
 
 ### Throw Chair
 Whenever frustrated, a student my resort to flinging furniture around to relieve them of tension. Usually this involves a desk or a chair. When thrown, chairs can be extremely lethal, causing heavy bruising, concussions, or open wounds. Many school boards have a policy against throwing, especially chairs.
