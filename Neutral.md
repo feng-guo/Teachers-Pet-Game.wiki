@@ -28,7 +28,7 @@ Instead of walking the 2 meters, some people prefer calling an Uber to arrive at
 
 **Description**: Why are you Ubering there, it's literally 2 steps away.
 
-**Effect*
+**Effect**
 * Doubles the speed of the user
 * PP: 10
 
