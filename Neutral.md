@@ -1,4 +1,4 @@
-Neutral moves do not belong in either science, math, English, or Technology. If a person is neutral, it is because they specialize in something non-STEM and therefore irrelevant. Moves that are neutral are either physical or also non-STEM. 
+Neutral moves do not belong in either science, math, English, or Technology. If a person is neutral, it is because they specialize in something non-STEM (Science, Technology, English, Math) and therefore irrelevant. Moves that are neutral are either physical or also non-STEM. 
 
 # Moves
 ## Attack
