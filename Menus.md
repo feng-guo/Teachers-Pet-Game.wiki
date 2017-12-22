@@ -1,4 +1,6 @@
-# We are going to have all of the menus integrated into a mobile phone so that users can access menus through apps on their devices
+# Mobile Menu
+
+We are going to have all of the menus integrated into a mobile phone so that users can access menus through apps on their devices
 
 - Google classroom (items)
 - Teach assist (completion)
