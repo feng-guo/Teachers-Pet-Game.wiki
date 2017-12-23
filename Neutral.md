@@ -2,6 +2,17 @@ Neutral moves do not belong in either science, math, English, or Technology. If 
 
 # Moves
 ## Attack
+### Meter Stick
+As a measuring tool, a meter stick is vital to every experiment conducted in elementary school. From fake helicopters to seeing how long the hallway is, the meter has served an essential function. In the older days, in addition to its measuring capabilities, can be used as a tool for corporal punishment. While uncommon today, the threat of it is always present to those sleeping, or otherwise unsuspecting.
+
+**Description**: Whack whack
+
+**Effect**
+* Base power: 65
+* Accuracy: 90%
+* PP: 12
+* Priority +1
+
 ### Throw Basketball
 As a sport, basketball is very popular sport among young individuals. It is a high-intensity sport because players are expected to run, dribble a ball, and shoot when necessary. Basketballs are also relatively hard, except not really.
 
