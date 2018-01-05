@@ -23,10 +23,12 @@ Heal items help the character recover HP or PP for certain moves so they can con
 * Bulk Barn Candy: +40 (HP)
 * Tim Hortons Coffee: +10 (PP)
 * Starbucks Frappuccino: full restore (PP)
-* Red bull: full restore (PP)
-* Ramen: cure status
-* Doritos: cure status
-* Chicken Nuggets: revive
+* Red bull: cure sleep status 
+* Ramen: cure burn status
+* Doritos: cure poison status
+* Tea: cure stunned status
+* Chicken Nuggets (20): half revive
+* Chicken Nuggets (50): full revive
 
 # Capture Items
 Capture items are used by a playable character within the current party on another playable character not within the party to have them join. The attraction is usually caused by the allure of high marks in the competitive environment of Richmond Hill High School.
