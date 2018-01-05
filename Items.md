@@ -7,6 +7,7 @@ Stats items improve either the attack, defense, intelligence, speed, or health o
 * Dumbbells: Increase Attack by 10%
 * Notes: Increase Defense by 10%
 * Calculator: Increase Intelligence by 10%
+* Starbucks Card: Increase Health by 6%
 ### Clothing Items
 * Jordans: Increase Speed by 10%
 * Yeezys: Increase Speed by 15%
