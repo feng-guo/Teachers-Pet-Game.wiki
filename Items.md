@@ -15,7 +15,7 @@ Stats items improve either the attack, defense, intelligence, speed, or health o
 * Stussy Sweater: Increase Attack by 20%
 
 ## Heal Items
-Heal items help the character recover PP for certain moves so they can continue using them in battle. They generally consist of various food and drinks.
+Heal items help the character recover HP for certain moves so they can continue using them in battle. They generally consist of various food and drinks.
 * Caf food: +5
 * Tim Hortons Coffee: +10
 * McDonald's burger: +20
@@ -26,8 +26,8 @@ Heal items help the character recover PP for certain moves so they can continue 
 
 # Capture Items
 Capture items are used by a playable character within the current party on another playable character not within the party to have them join. The attraction is usually caused by the allure of high marks in the competitive environment of Richmond Hill High School.
-* Aced Test
-* Aced Quiz
-* "Carry" on project
+* Aced Test: 80%
+* Aced Quiz: 50%
+* "Carry" on project: 75%
 
 
