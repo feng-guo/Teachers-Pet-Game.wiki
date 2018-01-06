@@ -7,12 +7,12 @@ Stats items improve either the attack, defense, intelligence, speed, or health o
 * Dumbbells: Increase Attack by 10%
 * Notes: Increase Defense by 10%
 * Calculator: Increase Intelligence by 10%
-* Starbucks Card: Increase Health by 6% of max Health per turn
+* Starbucks Card: Increase Health by 6% of Max Health per turn
 ### Clothing Items
 * Jordans: Increase Speed by 10%
 * Yeezys: Increase Speed by 15%
 * Headband: Increase Intelligence by 10%
-* Headphones: Increase max Health by 10%
+* Headphones: Increase Max Health by 10%
 * Stussy Sweater: Increase Attack by 20%
 
 ## Heal Items
