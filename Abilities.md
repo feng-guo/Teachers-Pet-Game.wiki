@@ -34,7 +34,7 @@ When the mental health of the user is below 1/4 of their maximum, their intellig
 The person is extremely lucky. Like free marks, find $20 on the ground kind of lucky.
 
 **Effect**:
-The hit chance of moves and chances to wake up are doubled.
+The hit chance of moves, including additional effects, and chances to wake up are doubled.
 
 ## Persistent
 **Description**:
