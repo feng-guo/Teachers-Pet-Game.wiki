@@ -18,14 +18,14 @@ Johann has the [Extreme Luck](https://github.com/feng-guo/Teachers-Pet-Game/wiki
 
 ## Moveset
 ### Starting moves
-* [Explode Phone](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#explode-phone)
+* [Spam Calculator](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#spam-calculator)
+* [Quick Maths](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#quick-maths)
 * [Work Out](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#work-out)
 * [Not Study](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#not-study)
-* [Self Loathe](https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#self-loathe)
 
 ### Learnable moves
 * [Flex](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#flex)
 * [Burn Piano Book](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#burn-piano-book)
-* [Spam Calculator](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#spam-calculator)
-* [Quick Maths](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#quick-maths)
 * [Write Reflection](https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#write-reflection)
+* [Self Loathe](https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#self-loathe)
+* [Explode Phone](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#explode-phone)
