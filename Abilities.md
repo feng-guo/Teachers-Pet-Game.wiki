@@ -8,6 +8,13 @@ The person tends to joke around in and out of class. They usually do not care ab
 **Effect**:
 There is 1/4 of a chance that any received attack damage would be halved.
 
+## Demoralize
+**Description**:
+When you've tried your best and you don't succeed, then you really just feel dumb. It's just bad.
+
+**Effect**:
+Halves the intelligence of the opponent when the character appears on the field. 
+
 ## Distressed
 **Description**:
 The person is constantly stressed and wanting to die because of all their responsibilities. When they feel the crunch time and start cramming, their intellectual capacity must increase so they will be able to pass their courses.
@@ -28,3 +35,17 @@ The person usually has a lot of stuff going on in terms of school and work. When
 
 **Effect**:
 When the mental health of the user is below 1/2 of their maximum, there is a 1/4 of a chance that any intelligence move is dodged.
+
+## Speed Boost
+**Description**:
+When you do something over and over again, you naturally become better at it. You become more familiar with the concepts of the task at hand, allowing you to increase the speed at which you do the task. That and you might just get Carpal Tunnel Syndrome.
+
+**Effect**:
+Every turn, the speed of the person is doubled.
+
+## Unaware
+**Description**:
+You're a brilliant student. You have good marks and everyone is jealous of you. Except for that one class you always seem to be failing in no matter what you do. You're pretty sure the teacher thinks you're weak, stupid, and slow. Maybe.
+
+**Effect**:
+The character with this ability ignores stat changes of their opponent, beneficial or not.
