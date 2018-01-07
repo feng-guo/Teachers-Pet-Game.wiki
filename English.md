@@ -43,15 +43,59 @@ Debating is the more articulate art of pure arguing and is generally more useful
 * Accuracy: 100%
 * PP: 10
 
+### Scream
+Screaming is commonly observed in the households of couples in a turbulent time. Or teenagers looking at TeachAssist. Or generally anywhere with a high stress environment. Screaming is usually loud, hurts your ears and makes you more vulnerable.
+
+**Description**: Dude chill.
+
+**Effect**
+* Base power: 80
+* Accuracy: 95%
+* PP: 8
+* 10% chance to lower the opponents defence by half.
+
 ### Swear
 Swearing, or cursing, is a category of words and/or phrases that are used whenever someone is distressed. Such words are taboo in the open because of the negative connotations that they carry. However, this does not stop some individuals doing so anyway.
 
 **Description**: Are you really swearing at Photoshop?
 
 **Effect**
-* Base power of 30
+* Base power: 30
 * Accuracy: 95%
 * PP: 20
+
+### Write Reflection
+In drama class, reflections are probably the best opportunities to boost your failing mark. The relative ease of spilling tea or honestly making things up with a bit of sprinkled language here and there would certainly impressive bored teachers. Except when you're Johann and your reflections are so terrible that they hurt.
+
+**Description**: I considered failing you.
+
+**Effect**:
+* Base power: 90
+* Accuracy: 100%
+* PP: 10
+* 10% chance to halve the opponent's intelligence
+
+## Miscellaneous
+### Sleep Talk
+When you are having bad dreams of your partner of 20 years leaving, it's normal to talk in your sleep. It's not normal if you're living a sexual fancy. Whatever floats your boat honestly.
+
+**Description**: Better than snoring? At least more entertaining.
+
+**Effect**:
+* Randomly selects another move when the user is asleep. Fails if the user is awake.
+* Accuracy: 100%
+* PP: 20
+
+## Stat Change
+### Self Loathe
+Life sucks, you suck, everything sucks, you're going to die, no one loves you, the world is headed towards ruin, and your marks can't be raised. Might as well work out until you have massive guns.
+
+**Description**: Depression hurts. But you don't have to.
+
+**Effect**: 
+* Halves your defence, doubles your attack
+* Accuracy: 100%
+* PP: 10
 
 ## Status
 ### Life Lesson
