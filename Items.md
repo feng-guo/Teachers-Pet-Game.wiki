@@ -9,11 +9,14 @@ Stats items improve either the attack, defense, intelligence, speed, or health o
 * Calculator: Increase Intelligence by 10%
 * Starbucks Card: Increase Health by 6% of Max Health per turn
 ### Clothing Items
-* Jordans: Increase Speed by 10%
-* Yeezys: Increase Speed by 15%
-* Headband: Increase Intelligence by 10%
-* Headphones: Increase Max Health by 10%
-* Stussy Sweater: Increase Attack by 20%
+* Jordans(Shoes): Increase Speed by 10%
+* Yeezys(Shoes): Increase Speed by 15%
+* Headband(Hat): Increase Intelligence by 10%
+* Headphones(Hat): Increase Max Health by 10%
+* Stussy Sweater(Shirt): Increase Attack by 20%
+* Champion Sweater(Shirt): Increase Attack by 15%
+* Adidas Pants(Pants): Increase MAx Health by 5%
+* Sweatpants(Pants): Increase Defense by 20%
 
 ## Heal Items
 Heal items help the character recover HP or PP for certain moves so they can continue using them in battle. They generally consist of various food and drinks.
