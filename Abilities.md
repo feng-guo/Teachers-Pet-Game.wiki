@@ -1,6 +1,13 @@
 Abilities are a battle mechanic that affects how battles are fought. Abilities are all passive and may require specific scenarios to activate.
 
 # List of abilities
+## Avoidant
+**Description**:
+The person you want to avoid because they're scary, stupid, or rude. Whatever the reason, you just avoid them.
+
+**Effect**:
+All moves used against the character have their hit chance quartered. In the Overworld, if they are the lead character, battles will not automatically start if the player is in range.
+
 ## Clown
 **Description**:
 The person tends to joke around in and out of class. They usually do not care about their academics a whole lot.
@@ -21,6 +28,13 @@ The person is constantly stressed and wanting to die because of all their respon
 
 **Effect**: 
 When the mental health of the user is below 1/4 of their maximum, their intelligence doubles. This ability must be triggered after the user is hit with an attack.
+
+## Extreme Luck
+**Description**:
+The person is extremely lucky. Like free marks, find $20 on the ground kind of lucky.
+
+**Effect**:
+The hit chance of moves and chances to wake up are doubled.
 
 ## Persistent
 **Description**:
