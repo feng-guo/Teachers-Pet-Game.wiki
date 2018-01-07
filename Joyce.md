@@ -24,5 +24,5 @@ Joyce has the [Persistent](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Ab
 * [Call Uber](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#call-uber)
 
 ### Learnable moveset
-* [Calculate Average](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#calculate-average)
+* [Calculate Mark](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#calculate-mark)
 * [Spam Calculator](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#spam-calculator)
