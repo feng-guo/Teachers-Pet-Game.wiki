@@ -18,10 +18,10 @@ Angela has the [Protective](https://github.com/feng-guo/Teachers-Pet-Game/wiki/A
 
 # Moveset
 ### Starting Moveset
-* Protecc
-* Drink bubble tea
+* [Dissect frog](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#dissect-frog)
+* [Drink bubble tea](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#drink-bubble-tea)
 * [Cry](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#cry)
-* [Chemistry Pun](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Science)
+* [Chemistry Pun](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Science#chemistry-pun)
 
 ### Learnable Moves
 * [Quick Maths](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#quick-maths)
