@@ -1,4 +1,3 @@
-Features
 * 2D top-down RPG where the characters move around the school
 * Uses WASD to move, ESC to close the game, space/f to interact with environment or NPCs, ENTER to pull up inventory
 * Initial party of four characters can be expanded to 6
