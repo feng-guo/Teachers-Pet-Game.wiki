@@ -11,19 +11,19 @@ Angela is a sweet girl who acts like a mom towards her friends. However, due to 
 * Speed: 35
 
 # Typing
-Angela is of the Science Type
+Angela is of the [Science](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Science) Type
 
 # Ability
-Angela is of the 
+Angela has the [Protective](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Abilities#protective) Ability
 
 # Moveset
 ### Starting Moveset
 * Protecc
 * Drink bubble tea
-* Cry
-* Chemistry Pun
+* [Cry](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#cry)
+* [Chemistry Pun](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Science)
 
 ### Learnable Moves
-* Quick Maths
-* Cram
-* Argue
+* [Quick Maths](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#quick-maths)
+* [Cram](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Neutral#cram)
+* [Argue](https://github.com/feng-guo/Teachers-Pet-Game/wiki/English#argue)
