@@ -43,6 +43,13 @@ The person is very hardworking and maintains a high work ethic. They persevere e
 **Effect**:
 When the mental health of the user is below 1/4 of their maximum, their defence doubles. This ability must be triggered after the user is hit with an attack.
 
+## Protective
+**Description**:
+Like a mother hen, this person will protect their own at all costs. When it looks like they are failing at doing so, their instincts kick in and they go on a murderous rampage.
+
+**Effect**:
+When the defense of the user is below 1/4 of their maximum, their speed and attack double.
+
 ## Relieve
 **Description**:
 The person usually has a lot of stuff going on in terms of school and work. When it gets too much, they just tend to avoid work.
