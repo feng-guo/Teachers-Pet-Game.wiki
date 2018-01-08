@@ -15,7 +15,7 @@ Stats items improve either the attack, defense, intelligence, speed, or health o
 * Headphones(Hat): Increase Max Health by 10%
 * Stussy Sweater(Shirt): Increase Attack by 20%
 * Champion Sweater(Shirt): Increase Attack by 15%
-* Adidas Pants(Pants): Increase MAx Health by 5%
+* Adidas Pants(Pants): Increase Max Health by 5%
 * Sweatpants(Pants): Increase Defense by 20%
 
 ## Heal Items
