@@ -1,6 +1,18 @@
 Science is a vital aspect that is used to explain natural phenomenons when people do not believe in religion. Present since humans started thinking, science is now used to explain why we fall when we jump, what the world is composed of and how we are sentient. RHHS science has gained an interesting reputation, backed by its enthusiastically eccentric staff. Most students endure TLAP, dangerous labs, and dissections that churn the insides of any student.
 
 # Moves
+## Attack moves
+### Splash Acid
+A chemical substance that neutralizes alkalis, dissolves some metals, and turns litmus red; typically, a corrosive or sour-tasting liquid of this kind. Generally speaking, acids produce H+ ions when dissolved in water, but are now more recognized as a compound that accepts electron pairs. 
+
+**Description**: Please do not drink the acid when it is spilled. You will not hallucinate, you will die.
+
+**Effect**
+* Base power: 80
+* Accuracy: 100%
+* PP: 10
+* 10% chance to poison the opponent
+
 ## Effect
 ### TLAP
 Short for "Think Like a Physicist", TLAP is an integral aspect of the physics course at RHHS. TLAP is dreaded by all students taking physics and is rightfully so. Despite this, TLAP is probably useful somewhere in life
@@ -20,4 +32,15 @@ Chemistry is a science where puns are aplenty. Many puns can be derived from the
 **Effect**
 * Base power: 40
 * Accuracy: 100%
+* PP: 15
+
+## Status
+### Dissect Frog
+Dissections are an important aspect of biology and learning internal systems of organisms. However, because of the fact that the organisms have been preserved in a nasty liquid, it will make anyone sick. It smells gross, looks gross, and makes you feel gross. There is no point in taking biology because you learn everything you need to know about biology in computer science courses anyway.
+
+**Description**: Where is the duodenum in a fish I regret taking this course.
+
+**Effect**
+* Poisons the opponent
+* Accuracy: 90%
 * PP: 15
