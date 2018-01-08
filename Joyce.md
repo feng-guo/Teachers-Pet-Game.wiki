@@ -1,7 +1,7 @@
 Joyce is a playable character of Teacher's Pet. She is one of the four starting protagonists.
 
 ## History
-Joyce is a mentally constipated and sleep deprived individual who values her academics more than her sanity. She is a very high achieving student who signs up for more than she can handle. She is constantly working and maintains a good work ethic. She is interested in the Math subject.
+Joyce is a mentally constipated and sleep deprived individual who values her academics more than her sanity. She is a very high achieving student who signs up for more than she can handle. She is constantly working and maintains a good work ethic. She is interested in the [Math](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math) subject.
 
 ## Base statistics
 * Health: 25
