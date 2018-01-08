@@ -96,6 +96,15 @@ Crying is a good part of school because it relieves the mental stresses associat
 * Puts the user to sleep
 * PP: 5
 
+### Drink Bubble Tea
+Bubble tea is an essential aspect of student life in the GTA. Shops rake in massive profits selling glorified tea with milk to rich fobs who must intake an overage of sugar. Despite the immense health issues, bubble tea drinkers ignore these health warnings simply because they either don't care or just love bubble tea.
+
+**Description**: You wanna go to Chatime?
+
+**Effect**
+* Refills half the health of the user
+* PP: 10
+
 ### Flex
 Jacked people flex because they have muscles. They like to compensate for something else and let others notice what they have been working on for the longest time.
 
