@@ -64,6 +64,13 @@ The person is very hardworking and maintains a high work ethic. They persevere e
 **Effect**:
 When the mental health of the user is below 1/4 of their maximum, their defence doubles. This ability must be triggered after the user is hit with an attack.
 
+## Power Boost
+**Description**:
+You're a tank and you absorbed the power of your enemies
+
+**Effect**:
+Every turn, the attack of the person is doubled.
+
 ## Protective
 **Description**:
 Like a mother hen, this person will protect their own at all costs. When it looks like they are failing at doing so, their instincts kick in and they go on a murderous rampage.
