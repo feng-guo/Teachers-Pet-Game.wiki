@@ -1,6 +1,13 @@
 Abilities are a battle mechanic that affects how battles are fought. Abilities are all passive and may require specific scenarios to activate.
 
 # List of abilities
+## Annoying
+**Description**:
+The person you want to avoid because they're annoying. You kinda just want to punch them.
+
+**Effect**:
+The attack of the opponent doubles.
+
 ## Avoidant
 **Description**:
 The person you want to avoid because they're scary, stupid, or rude. Whatever the reason, you just avoid them.
