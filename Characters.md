@@ -58,6 +58,7 @@ Current list of characters that we are planning to implement
 * [Shihan Qin](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Shihan)
 * [Dani Fox](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Dani)
 * [Tara Rafi](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Tara)
+* [Aaron Yee](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Aaron)
 
 ## Completely Random People
 * [Random Niner](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Random-Niner)
