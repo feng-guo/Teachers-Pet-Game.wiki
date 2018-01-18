@@ -43,6 +43,13 @@ The person is extremely lucky. Like free marks, find $20 on the ground kind of l
 **Effect**:
 The hit chance of moves, including additional effects, and chances to wake up are doubled.
 
+## Osmosis
+**Description**:
+Osmosis is the diffusion of water through a semi-permeable membrane. The phrase "learning through osmosis" is a sentence that describes how people learn through purely absorption of learning materials by being in physical contact with them. 
+
+**Effect**:
+When a character defeats their opponent, their intelligence doubles.
+
 ## Persistent
 **Description**:
 The person is very hardworking and maintains a high work ethic. They persevere even when it hurts.
