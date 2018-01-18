@@ -27,7 +27,7 @@ Current list of characters that we are planning to implement
 ### Tech Department
 * [Mr. Mangat](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Mr.-Mangat)
 * [Ms. Stretten](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Ms.-Stretten)
-* [Ms. Martin](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Ms.-Martin
+* [Ms. Martin](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Ms.-Martin)
 
 ### English Department
 * [Mr. Pomakov](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Mr.-Pomakov)
@@ -58,3 +58,6 @@ Current list of characters that we are planning to implement
 * [Shihan Qin](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Shihan)
 * [Dani Fox](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Dani)
 * [Tara Rafi](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Tara)
+
+## Completely Random People
+* [Random Niner](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Random-Niner)
