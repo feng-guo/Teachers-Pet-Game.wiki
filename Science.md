@@ -14,6 +14,21 @@ A chemical substance that neutralizes alkalis, dissolves some metals, and turns 
 * 10% chance to poison the opponent
 
 ## Effect
+### Teach Stoichiometry
+Chemistry is just grade 4 math with ratios and having some equations next to each other and multiplying some random numbers together until you get a correct answer. You kinda just play around, sleep around and fail the test somehow.
+
+**Description**: Why did I just fail this unit.
+
+**Effect**
+* Halves the intelligence of the opponent
+* Puts the opponent to sleep
+
+**Description**: Why did I just fail this unit.
+
+**Effect**
+* Halves the intelligence of the opponent
+* Puts the opponent to sleep
+
 ### TLAP
 Short for "Think Like a Physicist", TLAP is an integral aspect of the physics course at RHHS. TLAP is dreaded by all students taking physics and is rightfully so. Despite this, TLAP is probably useful somewhere in life
 
@@ -44,3 +59,15 @@ Dissections are an important aspect of biology and learning internal systems of 
 * Poisons the opponent
 * Accuracy: 90%
 * PP: 15
+
+## Intelligence
+### Titration
+Titration, in theory, is mixing two solutions and having some equations next to each other and multiplying some random numbers together until you get a correct answer. You kinda just play around with an expensive piece of glass, and hope that you don't overshoot the titrant. Usually, you should be working with dilute solutions but if you are dumb, 18M HCl isn't that bad.
+
+**Description**: Crap I used the wrong significant figures in my calculations and now my numbers are all wrong.
+
+**Effect**
+* Base power: 70
+* PP: 15
+* Accuracy = 100%
+* 30% chance to poison the opponent
