@@ -2,6 +2,17 @@ Science is a vital aspect that is used to explain natural phenomenons when peopl
 
 # Moves
 ## Attack moves
+### Electrocute Paperclip 
+Sticking a paperclip in a socket is never a good idea. The high voltage from an active outlet is more than enough to kill someone that is not thinking properly. They become stunned and can go into cardiac arrests as their sinoatrial node functions improperly.
+
+**Description**: You could have burned down the portable!
+
+**Effect**
+* Base power: 120
+* Accuracy: 70%
+* PP: 10
+* 70% chance to stun the player
+
 ### Splash Acid
 A chemical substance that neutralizes alkalis, dissolves some metals, and turns litmus red; typically, a corrosive or sour-tasting liquid of this kind. Generally speaking, acids produce H+ ions when dissolved in water, but are now more recognized as a compound that accepts electron pairs. 
 
