@@ -14,7 +14,7 @@ Mr. Shim was once a young man with aspiring dreams. Now he teaches math to year 
 Mr. Shim is of the [Math](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math) Type.
 
 ## Ability
-Mr. Shim has the [Demoralize](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Abilities#deflate) ability
+Mr. Shim has the [Demoralize](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Abilities#demoralize) ability
 
 ## Moveset
 * [Trigonometry Test](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#trigonometry-test)
