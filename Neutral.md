@@ -188,3 +188,14 @@ A long, black, and glorified recorder, clarinets are hallmarked as one of the ea
 * Accuracy: 100%
 * PP: 20
 * Double's the user's intelligence
+
+### Play Clarinet
+A curved, brass, and glorified recorder, saxophones are hallmarked as probably the second easiest instrument to pick up and play. Despite this, it does take a good chunk of time to skill and master, in order to play faster, more accurately, and with better tone. Saxophones are also much cooler than the other instruments because they're a jazz staple.
+
+**Description**: You kinda look like sad.
+
+**Effect**
+* Base power: 20
+* Accuracy: 100%
+* PP: 20
+* Double's the user's intelligence
