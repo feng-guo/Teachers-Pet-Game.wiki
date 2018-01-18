@@ -176,3 +176,15 @@ Working out, or exercising is an excellent to stay fit. Used to lose weight, gai
 * Doubles the attack and speed of the user.
 * Accuracy: 100%
 * PP: 20
+
+## Intelligence
+### Play Clarinet
+A long, black, and glorified recorder, clarinets are hallmarked as one of the easiest instruments to pick up and play. Despite this, it does take a good chunk of time to skill and master, in order to play faster, more accurately, and with better tone.
+
+**Description**: You kinda look like a snake charmer.
+
+**Effect**
+* Base power: 20
+* Accuracy: 100%
+* PP: 20
+* Double's the user's intelligence
