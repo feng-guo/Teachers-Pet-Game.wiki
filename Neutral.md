@@ -13,6 +13,18 @@ You know as a child how your parents forced you to play the piano. You either lo
 * PP: 12
 * 50% chance to burn either the player or opponent
 
+### Clap
+Clapping is something you do when you celebrate an achievement: your's or someone other's. Clapping is a very positive action that you can do very quickly.
+
+**Description**: Yay, TLAP!
+
+**Effect**
+* Base power: 40
+* Accuracy: 100
+* PP: 15
+* Priority: 3
+* 10% to double the intelligence of the user
+
 ### Explode Phone
 Whether it's from months of misuse or you washed it or your charger malfunctions, an exploding phone can get the best of us sometimes.
 
@@ -110,9 +122,18 @@ Jacked people flex because they have muscles. They like to compensate for someth
 
 **Description**: Stop flexing, you're embarrassing yourself here.
 
-**Effect*
+**Effect**
 * Doubles the attack and defence of the user
 * PP: 10
+
+### Greet
+Greeting someone is a very friendly action that makes them feel more welcome. Being acknowledged is very nice.
+
+**Description**: Hi everyone!
+
+**Effect**
+* Halves the defence of the user
+* PP: 15
 
 ### Make Memes
 Memes are a universal method of communication. People of different cultures can all learn to accept this form of communication, mainly via the Internet. While a lot of memes are garbage, the more relatable ones are considered to be funny and are therefore more accepted. There is a sense of pride when making memes, which increases the mental health of the user.
