@@ -18,7 +18,7 @@ Ms. Kostanenko has the [Demoralize](https://github.com/feng-guo/Teachers-Pet-Gam
 
 ## Moveset
 * [Splash Acid](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Science#splash-acid)
-* [Teach Stoicheometry](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Science#teach-steocheometry)
+* [Teach Stoichiometry](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Science#teach-stoichiometry)
 * [Titration](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Science#titration)
 * [Mark Test](https://github.com/feng-guo/Teachers-Pet-Game/wiki/Math#mark-test) 
 
