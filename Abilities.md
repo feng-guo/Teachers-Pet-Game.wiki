@@ -43,6 +43,13 @@ The person is extremely lucky. Like free marks, find $20 on the ground kind of l
 **Effect**:
 The hit chance of moves, including additional effects, and chances to wake up are doubled.
 
+## Friendly
+**Description**:
+Meeting a friend person makes you less aware of yourselves as you genuinely enjoy the company of the people around you. You let your guard down
+
+**Effect**:
+The defence of the opponent is halved when the character appears on the field.
+
 ## Osmosis
 **Description**:
 Osmosis is the diffusion of water through a semi-permeable membrane. The phrase "learning through osmosis" is a sentence that describes how people learn through purely absorption of learning materials by being in physical contact with them. 
