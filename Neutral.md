@@ -70,6 +70,16 @@ Put that chair down!
 * PP: 10
 
 ## Effect
+### Balls Away
+When you balling in gym class and then class starts and you already know what's about to go down. BALLS AWAYYYYYYY.
+
+**Description**: BALLS AWAY
+
+**Effect**
+* Doubles the speed of the user
+* Halves defence of opponent
+* PP: 10
+
 ### Call Uber
 Instead of walking the 2 meters, some people prefer calling an Uber to arrive at their destination. Said people are usually stacked or just very, very lazy.
 
